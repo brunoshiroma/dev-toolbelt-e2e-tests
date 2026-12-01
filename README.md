@@ -14,7 +14,7 @@ Este projeto contém testes automatizados para validar:
 
 ## 🚀 Pré-requisitos
 
-- Node.js 16+
+- Node.js 22.x, 24.x ou 26+
 - npm ou yarn
 - dev-toolbelt rodando localmente (http://localhost:8080)
 
